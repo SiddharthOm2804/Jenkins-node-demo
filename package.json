@@ -2,7 +2,22 @@
   "name": "jenkins-node-demo",
   "version": "1.0.0",
   "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/SiddharthOm2804/Jenkins-node-demo#readme",
+  "bugs": {
+    "url": "https://github.com/SiddharthOm2804/Jenkins-node-demo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SiddharthOm2804/Jenkins-node-demo.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
   "main": "dist/server.js",
+  "directories": {
+    "test": "tests"
+  },
   "scripts": {
     "dev": "node src/server.js",
     "start": "node dist/server.js",
@@ -11,17 +26,13 @@
     "test:ci": "JEST_JUNIT_OUTPUT_DIR=reports/junit JEST_JUNIT_OUTPUT_NAME=junit.xml jest --ci --coverage --reporters=default --reporters=jest-junit",
     "build": "rm -rf dist && esbuild src/server.js --bundle --platform=node --packages=external --outfile=dist/server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "esbuild": "^0.28.2",
-    "eslint": "^10.10.0", 
+    "eslint": "^10.10.0",
     "globals": "^17.12.0",
     "jest": "^30.5.1",
     "jest-junit": "^17.0.0",
